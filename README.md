@@ -1,4 +1,4 @@
-# sigara2
+# Looply
 
 A new Flutter project.
 
